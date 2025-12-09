@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1a1a1a;
+  font-family: Arial, sans-serif;
+}
+
+.radio-button {
+  background: linear-gradient(135deg, #ff4d4d, #ff9900);
+  border: none;
+  border-radius: 50px;
+  padding: 20px 40px;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.radio-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.radio-button:active {
+  transform: scale(0.95);
+}
